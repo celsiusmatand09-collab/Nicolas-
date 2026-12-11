@@ -1,0 +1,6 @@
+{
+  "name": "Chorale Saint Nicolas",
+  "description": "Plateforme liturgique, partitions PDF, audio par pupitre et administration de la Chorale Saint Nicolas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
